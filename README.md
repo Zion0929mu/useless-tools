@@ -1,0 +1,1 @@
+# Useless Tools\n\nBecause doing nothing is too mainstream
