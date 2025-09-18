@@ -1,0 +1,1 @@
+def useless_button():\n    print('Button pressed - nothing happened')
